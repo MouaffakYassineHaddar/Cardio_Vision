@@ -1,0 +1,9 @@
+id,groups
+1,left bundle branch block|lbbb|bloc de branche gauche|bbg
+2,right bundle branch block|rbbb|bloc de branche droit|bbd
+3,first-degree|first degree|1st degree|1st-degree|premier degre;av block|atrioventricular|pr interval|bav
+4,qtc|qt interval|qt prolong|long qt;500|torsade|drug|medication|prolong
+5,stemi|st elevation|st-elevation|sus-decalage;j point|j-point|v2|v3|threshold
+6,hyperkalemi|hyperkaliemi|high potassium
+7,mobitz|wenckebach|luciani;av block|atrioventricular|second-degree|second degree|bav
+8,sokolow|left ventricular hypertrophy|lvh|hypertrophie ventriculaire gauche|hvg

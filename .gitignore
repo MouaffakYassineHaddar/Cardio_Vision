@@ -1,0 +1,61 @@
+﻿# Environnement
+venv/
+.venv/
+.env
+__pycache__/
+*.pyc
+.vscode/
+.ipynb_checkpoints/
+
+# Données et modèles (trop lourds / sous licence)
+data/
+models/
+*.pth
+*.npy
+*.sqlite3
+
+# Sorties générées
+outputs/
+eval_results/
+evaluation/results_ragas/
+*.log
+
+# API keys and secrets
+.env.*
+!.env.example
+secrets.toml
+.streamlit/secrets.toml
+
+# Vector databases
+chroma_db/
+vectorstore/
+
+# Python environments
+env/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+# Deep learning models
+*.pt
+*.pth
+*.h5
+*.keras
+*.onnx
+*.pkl
+*.joblib
+
+# Additional databases
+*.db
+*.sqlite
+
+# Sensitive patient information
+patient_data/
+private_data/
+
+# Python cache
+*.py[cod]
+.pytest_cache/

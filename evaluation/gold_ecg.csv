@@ -1,0 +1,31 @@
+id,groups
+1,qrs;duration|duree|normal
+2,left bundle branch block|lbbb|bloc de branche gauche|bbg
+3,st elevation|st-elevation|st segment elevation|sus-decalage|j point|j-point;stemi|v2|v3|myocardial infarction|infarct
+4,ventricular tachycardia|tachycardie ventriculaire;aberran|supraventricular|supraventriculaire|wide complex|wide-complex|qrs large
+5,hypokalemi|hypokaliemi|low potassium
+6,sokolow|sokolov
+7,brugada
+8,qtc|qt interval|qt prolong|long qt;500|drug|medication|discontinu|60 ms
+9,t wave|onde t;inver|negative|negatif;v1|v2|v3|precordial|precordiales
+10,pericarditis|pericardite
+11,flutter;sawtooth|saw-tooth|saw tooth|dents de scie|f wave|f-wave|ondes f|atrial
+12,mobitz|wenckebach|luciani;av block|atrioventricular|bav|second-degree|second degree
+13,pulmonary embol|embolie pulmonaire;ecg|ekg|electrocardiogra|s1q3t3|s1q3|right heart strain|t wave inversion
+14,premature ventricular|ventricular premature|pvc|extrasystole|ventricular ectopy|ventricular ectopic|esv
+15,heart rate|frequence cardiaque;25 mm|300|1500|large box|large square|big box|grands carreaux|small box
+16,atrial fibrillation|fibrillation atriale|fibrillation auriculaire|afib;irregular|irreguli|p wave|onde p|30 s|30 sec|absence
+17,atrial fibrillation|fibrillation atriale|fibrillation auriculaire|afib;paroxysmal|persistent|permanent|paroxystique|persistante|classification
+18,cha2ds2|chads
+19,right bundle branch block|rbbb|bloc de branche droit|bbd
+20,stemi|st elevation|st-elevation|sus-decalage;inferior|inferieur|avf|iii
+21,hyperkalemi|hyperkaliemi|high potassium
+22,accelerated idioventricular|idioventricular|riva|aivr
+23,resynchron|crt|biventricular
+24,nstemi|non-st|non st elevation|nste-acs|nste acs;invasive|angiograph|coronarographie|24 h|24 hour|24-hour
+25,long qt|lqts|qt long|prolonged qt;congenital|congenit|schwartz|480|inherited|hereditary
+26,complete heart block|third-degree|third degree|3rd degree|bav complet|isorhythmic|av dissociation|atrioventricular dissociation;av block|atrioventricular|dissociation
+27,thrombolysis|fibrinolysis|fibrinolytic|thrombolyse|fibrinolyse;stemi|st elevation|st-elevation|myocardial infarction|infarct
+28,posterior;infarct|myocardial|infarctus|mi|ischemia
+29,wells
+30,atrial fibrillation|fibrillation atriale|fibrillation auriculaire|afib;anticoagulat|noac|doac|aod|oral anticoagulant
